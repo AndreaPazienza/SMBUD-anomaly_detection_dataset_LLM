@@ -17,8 +17,8 @@ Every sample is modeled as a JSON document following a common schema, which make
 - `Notebook/`: Contains the Jupyter Notebook.
   - `AnomalyDataset.ipynb`: Defines the schema, generates and extracts the samples, validates each category, exports the dataset and analyzes its composition.
 - `Deliverables/`: Contains the project report and the dataset.
-  - `dataset/anomaly_dataset.json`: The dataset as a list of JSON documents.
-  - `dataset/anomaly_dataset.csv`: The same dataset in CSV format (semicolon-separated).
+  - `dataset/anomaly_dataset.json`: Dataset as a list of JSON documents.
+  - `dataset/anomaly_dataset.csv`: Same dataset in CSV format (semicolon-separated).
 
 ---
 
